@@ -8,14 +8,14 @@
 img {
   width: 120px;
   height: 120px;
-  box-shadow: 0 0 10px 10px white;
+  box-shadow: 0 0 10px 10px rgb(8, 6, 6);
   border-radius: 50px;
 }
 
 body {
-  background: #0f0042;
+  background: #000000;
 }
-
+ 
 .card {
   width: 90%;
   max-width: 470px;
